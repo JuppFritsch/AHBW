@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Kontakt zur Ambulanten Hospizgruppe Bad Wurzach - Nehmen Sie Kontakt mit uns auf für Beratung, Begleitung oder ehrenamtliche Mitarbeit."
+    />
+    <meta
+      name="keywords"
+      content="Kontakt, Hospiz Bad Wurzach, Beratung, Hospizgruppe Kontakt, Sterbebegleitung anfragen"
+    />
+    <meta name="author" content="Ambulante Hospizgruppe Bad Wurzach" />
+
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" href="favicon.svg" />
+    <title>Kontakt - Ambulante Hospizgruppe Bad Wurzach</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="nav-logo">
+            <span>💚 AHBW</span>
+          </div>
+          <div class="nav-menu" id="nav-menu">
+            <a href="index.html#start" class="nav-link">Start</a>
+            <a href="index.html#beratung" class="nav-link">Beratung</a>
+            <a href="index.html#begleitung" class="nav-link">Begleitung</a>
+            <a href="index.html#events" class="nav-link">Events</a>
+            <a href="index.html#unterstuetzung" class="nav-link"
+              >Unterstützung</a
+            >
+            <a href="kontakt.html" class="nav-link">Kontakt</a>
+          </div>
+          <div class="nav-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Kontakt -->
+      <section id="kontakt" class="section contact" style="margin-top: 100px">
+        <div class="container">
+          <h1>📞 Kontakt</h1>
+          <p class="section-intro" style="color: white; margin-bottom: 50px">
+            Nehmen Sie gerne Kontakt mit uns auf. Wir sind für Sie da - für
+            Beratung, Begleitung oder wenn Sie sich ehrenamtlich engagieren
+            möchten.
+          </p>
+
+          <div class="contact-wrapper">
+            <!-- Kontaktinformationen -->
+            <div class="contact-info">
+              <h3>Ambulante Hospizgruppe Bad Wurzach</h3>
+              <div class="contact-details">
+                <div class="contact-item">
+                  <span class="contact-icon">📍</span>
+                  <div>
+                    <strong>Adresse:</strong><br />
+                    Musterstraße 12<br />
+                    88410 Bad Wurzach
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-icon">📞</span>
+                  <div>
+                    <strong>Telefon:</strong><br />
+                    <a href="tel:+4975642345678">07564 / 234 56 78</a>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-icon">📱</span>
+                  <div>
+                    <strong>Mobil:</strong><br />
+                    <a href="tel:+491234567890">0123 / 456 78 90</a><br />
+                    <small>(Notfall/außerhalb der Bürozeiten)</small>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-icon">✉️</span>
+                  <div>
+                    <strong>E-Mail:</strong><br />
+                    <a href="mailto:info@hospizgruppe-badwurzach.de"
+                      >info@hospizgruppe-badwurzach.de</a
+                    >
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-icon">🕒</span>
+                  <div>
+                    <strong>Bürozeiten:</strong><br />
+                    Montag - Freitag: 9:00 - 17:00 Uhr<br />
+                    <small
+                      >Termine auch außerhalb der Bürozeiten nach Vereinbarung
+                      möglich</small
+                    >
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-icon">🚗</span>
+                  <div>
+                    <strong>Anfahrt:</strong><br />
+                    Kostenlose Parkplätze vorhanden<br />
+                    <small>Barrierefreier Zugang</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Kontaktformular -->
+            <div class="contact-form-wrapper">
+              <h3>Nachricht senden</h3>
+              <p style="margin-bottom: 25px; font-size: 0.95rem; opacity: 0.9">
+                Nutzen Sie unser Kontaktformular für Ihre Anfrage. Wir melden
+                uns schnellstmöglich bei Ihnen zurück.
+              </p>
+              <form class="contact-form" id="contact-form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      required
+                      placeholder="Ihr vollständiger Name"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="email">E-Mail *</label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      required
+                      placeholder="ihre.email@beispiel.de"
+                      aria-required="true"
+                      aria-describedby="email-error"
+                    />
+                    <span id="email-error" class="error-message" role="alert" aria-live="polite"></span>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="phone">Telefon</label>
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      placeholder="Ihre Telefonnummer (optional)"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="preferred-contact">Bevorzugter Kontakt</label>
+                    <select id="preferred-contact" name="preferred-contact">
+                      <option value="">Bitte wählen...</option>
+                      <option value="email">E-Mail</option>
+                      <option value="phone">Telefon</option>
+                      <option value="both">E-Mail und Telefon</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="subject">Betreff *</label>
+                  <select id="subject" name="subject" required aria-required="true" aria-describedby="subject-error">
+                    <option value="">Worum geht es in Ihrer Anfrage?</option>
+                    <option value="beratung">Beratung gewünscht</option>
+                    <option value="begleitung">Begleitung anfragen</option>
+                    <option value="ehrenamt">Ehrenamtliche Mitarbeit</option>
+                    <option value="spende">Spende / Unterstützung</option>
+                    <option value="event">Veranstaltung / Event</option>
+                    <option value="trauer">
+                      Trauercafé / Trauerbegleitung
+                    </option>
+                    <option value="fortbildung">Fortbildung / Schulung</option>
+                    <option value="sonstiges">Sonstiges</option>
+                  </select>
+                  <span id="subject-error" class="error-message" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="urgency">Dringlichkeit</label>
+                  <select id="urgency" name="urgency">
+                    <option value="normal">
+                      Normal (Antwort innerhalb von 2-3 Werktagen)
+                    </option>
+                    <option value="urgent">
+                      Dringend (Antwort innerhalb von 24 Stunden)
+                    </option>
+                    <option value="emergency">
+                      Notfall (Sofortiger Rückruf erwünscht)
+                    </option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="message">Ihre Nachricht *</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    required
+                    placeholder="Beschreiben Sie bitte Ihr Anliegen. Je detaillierter Ihre Nachricht, desto besser können wir Ihnen helfen..."
+                    aria-required="true"
+                    aria-describedby="message-error message-help"
+                  ></textarea>
+                  <span id="message-help" class="sr-only">Mindestens 10 Zeichen erforderlich</span>
+                  <span id="message-error" class="error-message" role="alert" aria-live="polite"></span>
+                  <small
+                    style="color: rgba(255, 255, 255, 0.7); font-size: 0.85rem"
+                  >
+                    Alle Angaben werden vertraulich behandelt.
+                  </small>
+                </div>
+                <div class="form-group checkbox-group">
+                  <input type="checkbox" id="privacy" name="privacy" required />
+                  <label for="privacy">
+                    Ich habe die
+                    <a href="datenschutz.html" target="_blank"
+                      >Datenschutzerklärung</a
+                    >
+                    gelesen und stimme der Verarbeitung meiner Daten zu. *
+                  </label>
+                </div>
+                <div class="form-group checkbox-group">
+                  <input type="checkbox" id="newsletter" name="newsletter" />
+                  <label for="newsletter">
+                    Ich möchte gelegentlich Informationen über Veranstaltungen
+                    und Neuigkeiten der Hospizgruppe erhalten.
+                  </label>
+                </div>
+                <button type="submit" class="btn-primary form-submit">
+                  📧 Nachricht senden
+                </button>
+                <p
+                  style="
+                    font-size: 0.85rem;
+                    margin-top: 15px;
+                    opacity: 0.8;
+                    text-align: center;
+                  "
+                >
+                  * Pflichtfelder | Ihre Daten werden sicher übertragen und
+                  vertraulich behandelt.
+                </p>
+              </form>
+            </div>
+          </div>
+
+          <div class="contact-additional-info">
+            <div class="contact-emergency">
+              <h4>🚨 In akuten Notfällen</h4>
+              <p>
+                Bei akuten Krisensituationen außerhalb unserer Bürozeiten wenden
+                Sie sich bitte an:
+              </p>
+              <ul>
+                <li><strong>Notarzt:</strong> <a href="tel:112">112</a></li>
+                <li>
+                  <strong>Telefonseelsorge:</strong>
+                  <a href="tel:08001110111">0800 111 0 111</a> oder
+                  <a href="tel:08001110222">0800 111 0 222</a>
+                </li>
+                <li>
+                  <strong>Krisendienst Psychiatrie:</strong>
+                  <a href="tel:08001810771">0800 181 0 771</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="contact-info-box">
+              <h4>💚 Unser Versprechen</h4>
+              <p>
+                Wir nehmen jede Anfrage ernst und behandeln sie vertraulich.
+                Unser ehrenamtliches Team ist da, um zu helfen - kostenlos und
+                unabhängig von Religion oder Weltanschauung.
+              </p>
+            </div>
+          </div>
+
+          <div class="quote" style="margin-top: 50px">
+            <p>"Niemand sollte den letzten Weg allein gehen müssen."</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <h3>💚 Ambulante Hospizgruppe Bad Wurzach</h3>
+          <p>– Mitglied der Hospizbewegung –</p>
+          <p class="footer-values">Ehrenamtlich · Unabhängig · Menschlich</p>
+
+          <!-- Footer Links -->
+          <div class="footer-links">
+            <a href="impressum.html">Impressum</a>
+            <span>•</span>
+            <a href="datenschutz.html">Datenschutz</a>
+            <span>•</span>
+            <a href="kontakt.html">Kontakt</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile Menu Toggle
+      const mobileMenu = document.getElementById("mobile-menu");
+      const navMenu = document.getElementById("nav-menu");
+
+      mobileMenu.addEventListener("click", () => {
+        const isExpanded = mobileMenu.getAttribute("aria-expanded") === "true";
+        mobileMenu.classList.toggle("is-active");
+        navMenu.classList.toggle("active");
+        mobileMenu.setAttribute("aria-expanded", !isExpanded);
+        mobileMenu.setAttribute("aria-label", isExpanded ? "Menü öffnen" : "Menü schließen");
+      });
+
+      // Close mobile menu when clicking on a link
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.remove("is-active");
+          navMenu.classList.remove("active");
+        });
+      });
+
+      // Form Submission mit erweiterten Features
+      const contactForm = document.getElementById("contact-form");
+      contactForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        // Form validation
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const subject = document.getElementById("subject").value;
+        const message = document.getElementById("message").value.trim();
+        const privacy = document.getElementById("privacy").checked;
+
+        // Enhanced validation with better UX
+        let hasErrors = false;
+        
+        // Clear previous errors
+        document.querySelectorAll('.error-message').forEach(msg => {
+          msg.textContent = '';
+          msg.parentElement.classList.remove('has-error', 'has-success');
+        });
+        
+        // Name validation
+        if (!name) {
+          showFieldError('name', 'Bitte geben Sie Ihren Namen ein.');
+          hasErrors = true;
+        } else if (name.length < 2) {
+          showFieldError('name', 'Der Name muss mindestens 2 Zeichen lang sein.');
+          hasErrors = true;
+        } else {
+          showFieldSuccess('name');
+        }
+
+        // Email validation
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!email) {
+          showFieldError('email', 'Bitte geben Sie Ihre E-Mail-Adresse ein.');
+          hasErrors = true;
+        } else if (!emailRegex.test(email)) {
+          showFieldError('email', 'Bitte geben Sie eine gültige E-Mail-Adresse ein.');
+          hasErrors = true;
+        } else {
+          showFieldSuccess('email');
+        }
+        
+        // Subject validation
+        if (!subject) {
+          showFieldError('subject', 'Bitte wählen Sie einen Betreff aus.');
+          hasErrors = true;
+        } else {
+          showFieldSuccess('subject');
+        }
+
+        // Message validation
+        if (!message) {
+          showFieldError('message', 'Bitte geben Sie eine Nachricht ein.');
+          hasErrors = true;
+        } else if (message.length < 10) {
+          showFieldError('message', 'Ihre Nachricht sollte mindestens 10 Zeichen lang sein.');
+          hasErrors = true;
+        } else {
+          showFieldSuccess('message');
+        }
+        
+        // Privacy validation
+        if (!privacy) {
+          alert("❌ Bitte stimmen Sie der Datenschutzerklärung zu, um fortzufahren.");
+          document.getElementById('privacy').focus();
+          hasErrors = true;
+        }
+        
+        if (hasErrors) {
+          // Focus first error field
+          const firstError = document.querySelector('.has-error input, .has-error select, .has-error textarea');
+          if (firstError) {
+            firstError.focus();
+          }
+          return;
+        }
+
+        // Form submission simulation mit erweiterten Animationen
+        const submitBtn = document.querySelector(".form-submit");
+        const formWrapper = document.querySelector(".contact-form-wrapper");
+        const originalText = submitBtn.innerHTML;
+
+        // Phase 1: Loading Animation starten
+        submitBtn.innerHTML =
+          '<span class="loading-spinner"></span>Nachricht wird gesendet...';
+        submitBtn.disabled = true;
+        submitBtn.classList.add("loading");
+        formWrapper.classList.add("form-loading");
+
+        // Phase 2: Verschiedene Ladezustände simulieren
+        setTimeout(() => {
+          submitBtn.innerHTML =
+            '<span class="loading-spinner"></span>Verbindung wird aufgebaut...';
+        }, 800);
+
+        setTimeout(() => {
+          submitBtn.innerHTML =
+            '<span class="loading-spinner"></span>Daten werden übertragen...';
+        }, 1600);
+
+        // Phase 3: Erfolgreiche Übermittlung
+        setTimeout(() => {
+          // Button Erfolgs-State
+          submitBtn.classList.remove("loading");
+          submitBtn.classList.add("success");
+          submitBtn.innerHTML =
+            '<span class="success-checkmark"></span>Erfolgreich gesendet!';
+          formWrapper.classList.remove("form-loading");
+
+          // Erfolgs-Nachricht im Formular anzeigen
+          const existingMessage = document.querySelector(
+            ".form-success-message"
+          );
+          if (existingMessage) {
+            existingMessage.remove();
+          }
+
+          const successMessage = document.createElement("div");
+          successMessage.className = "form-success-message";
+          successMessage.innerHTML = `
+            <h4>✅ Nachricht erfolgreich gesendet!</h4>
+            <p>Vielen Dank für Ihre Nachricht. Wir werden uns so schnell wie möglich bei Ihnen melden.</p>
+            <p style="font-size: 0.9rem; margin-top: 10px; opacity: 0.8;">
+              📧 Eine Bestätigung wurde an ${email} gesendet.<br>
+              📞 Bei dringenden Anliegen: 07564 / 234 56 78
+            </p>
+          `;
+
+          formWrapper.appendChild(successMessage);
+
+          // Form nach Erfolg zurücksetzen
+          setTimeout(() => {
+            contactForm.reset();
+
+            // Button zurücksetzen
+            submitBtn.innerHTML = originalText;
+            submitBtn.disabled = false;
+            submitBtn.classList.remove("success");
+
+            // Success message entfernen
+            setTimeout(() => {
+              if (successMessage.parentNode) {
+                successMessage.style.animation =
+                  "success-slide-in 0.5s ease-out reverse";
+                setTimeout(() => {
+                  successMessage.remove();
+                }, 500);
+              }
+            }, 3000);
+
+            // Sanft nach oben scrollen
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }, 2000);
+        }, 2500);
+      });
+
+      // Real-time validation feedback
+      document.getElementById("email").addEventListener("blur", function () {
+        const email = this.value.trim();
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (email && !emailRegex.test(email)) {
+          this.style.borderColor = "#ff6b6b";
+          this.style.boxShadow = "0 0 5px rgba(255, 107, 107, 0.3)";
+        } else {
+          this.style.borderColor = "";
+          this.style.boxShadow = "";
+        }
+      });
+
+      // Character counter for message
+      const messageTextarea = document.getElementById("message");
+      const messageGroup = messageTextarea.parentNode;
+
+      // Create counter element
+      const counter = document.createElement("small");
+      counter.style.color = "rgba(255,255,255,0.7)";
+      counter.style.fontSize = "0.8rem";
+      counter.style.textAlign = "right";
+      counter.style.display = "block";
+      counter.style.marginTop = "5px";
+      messageGroup.appendChild(counter);
+
+      messageTextarea.addEventListener("input", function () {
+        const length = this.value.length;
+        counter.textContent = `${length} Zeichen`;
+
+        if (length < 10 && length > 0) {
+          counter.style.color = "#ff6b6b";
+          counter.textContent = `${length} Zeichen (mindestens 10 erforderlich)`;
+        } else {
+          counter.style.color = "rgba(255,255,255,0.7)";
+        }
+      });
+      
+      // Helper functions for form validation
+      function showFieldError(fieldName, message) {
+        const field = document.getElementById(fieldName);
+        const errorElement = document.getElementById(fieldName + '-error');
+        const formGroup = field.closest('.form-group');
+        
+        if (errorElement) {
+          errorElement.textContent = message;
+        }
+        
+        formGroup.classList.add('has-error');
+        formGroup.classList.remove('has-success');
+        field.setAttribute('aria-invalid', 'true');
+      }
+      
+      function showFieldSuccess(fieldName) {
+        const field = document.getElementById(fieldName);
+        const errorElement = document.getElementById(fieldName + '-error');
+        const formGroup = field.closest('.form-group');
+        
+        if (errorElement) {
+          errorElement.textContent = '';
+        }
+        
+        formGroup.classList.remove('has-error');
+        formGroup.classList.add('has-success');
+        field.setAttribute('aria-invalid', 'false');
+      }
+      
+      // Live validation
+      document.getElementById('name').addEventListener('blur', function() {
+        const value = this.value.trim();
+        if (value && value.length >= 2) {
+          showFieldSuccess('name');
+        } else if (value && value.length < 2) {
+          showFieldError('name', 'Der Name muss mindestens 2 Zeichen lang sein.');
+        }
+      });
+      
+      document.getElementById('email').addEventListener('blur', function() {
+        const value = this.value.trim();
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (value && emailRegex.test(value)) {
+          showFieldSuccess('email');
+        } else if (value && !emailRegex.test(value)) {
+          showFieldError('email', 'Bitte geben Sie eine gültige E-Mail-Adresse ein.');
+        }
+      });
+      
+      document.getElementById('subject').addEventListener('change', function() {
+        if (this.value) {
+          showFieldSuccess('subject');
+        }
+      });
+      
+      document.getElementById('message').addEventListener('blur', function() {
+        const value = this.value.trim();
+        if (value && value.length >= 10) {
+          showFieldSuccess('message');
+        } else if (value && value.length < 10) {
+          showFieldError('message', 'Ihre Nachricht sollte mindestens 10 Zeichen lang sein.');
+        }
+      });
+    </script>
+  </body>
+</html>
