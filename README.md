@@ -1,10 +1,10 @@
-# AHBW - Akademie für Holzbau und Wohnraumentwicklung
+# AHBW - Ambulante Hospizgruppe Bad Wurzach
 
-Eine moderne Website für die Akademie für Holzbau und Wohnraumentwicklung.
+Eine moderne Website für die Ambulante Hospizgruppe Bad Wurzach.
 
-## 🏗️ Über das Projekt
+## 💚 Über das Projekt
 
-Die AHBW-Website präsentiert die Akademie für Holzbau und Wohnraumentwicklung mit einem modernen, responsiven Design. Die Website bietet Informationen über Kurse, Services und die Mission der Akademie.
+Die AHBW-Website präsentiert die Ambulante Hospizgruppe Bad Wurzach mit einem modernen, responsiven Design. Die Website bietet Informationen über die Hospizarbeit, Services und die Mission der Gruppe.
 
 ## 🚀 Features
 
@@ -12,7 +12,6 @@ Die AHBW-Website präsentiert die Akademie für Holzbau und Wohnraumentwicklung 
 - **Moderne UI** - Klares, professionelles Design
 - **Interaktive Elemente** - Animationen und Hover-Effekte
 - **Vollständige Navigation** - Alle wichtigen Seiten verfügbar
-- **Kontaktformular** - Direkter Kontakt zur Akademie
 
 ## 📁 Projektstruktur
 
@@ -41,22 +40,20 @@ Die Website kann direkt durch Öffnen der `index.html` in einem modernen Browser
 ## 📱 Responsive Design
 
 Die Website ist vollständig responsiv und funktioniert optimal auf:
+
 - Desktop-Computern
 - Tablets
 - Smartphones
 
 ## 🎯 Mission der AHBW
 
-Die Akademie für Holzbau und Wohnraumentwicklung steht für:
-- Innovation im nachhaltigen Bauen
-- Fachliche Exzellenz in der Ausbildung
-- Zukunftsorientierte Lösungen für den Wohnungsbau
-- Umweltbewusste Bauweisen
+Die Ambulante Hospizgruppe Bad Wurzach steht für:
 
-## 📞 Kontakt
-
-Für weitere Informationen besuchen Sie unsere Kontaktseite oder nutzen Sie das integrierte Kontaktformular.
+- Begleitung und Unterstützung in schweren Zeiten
+- Professionelle Hospizarbeit mit Herz
+- Würdevoller Umgang mit dem Lebensende
+- Entlastung für Angehörige und Betroffene
 
 ---
 
-*Entwickelt mit 💚 für nachhaltiges Bauen und innovative Wohnlösungen*
+_Entwickelt mit 💚 für Menschlichkeit und würdevolle Begleitung_
